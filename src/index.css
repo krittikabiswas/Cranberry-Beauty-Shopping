@@ -2,87 +2,103 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Cranberry Beauty E-commerce Design System */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Soft pinkish white background */
+    --background: 350 100% 98%;
+    --foreground: 340 20% 15%;
 
+    /* Card styling */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 340 20% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 340 20% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Hot Pink Primary - #FF69B4 */
+    --primary: 330 100% 71%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Soft Rose Secondary */
+    --secondary: 350 50% 95%;
+    --secondary-foreground: 340 20% 25%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted pink tones */
+    --muted: 350 30% 94%;
+    --muted-foreground: 340 15% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Rose Gold Accent */
+    --accent: 15 60% 75%;
+    --accent-foreground: 340 20% 15%;
+
+    /* Cranberry Deep for special elements */
+    --cranberry: 340 80% 40%;
+    --cranberry-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 350 30% 90%;
+    --input: 350 30% 90%;
+    --ring: 330 100% 71%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
+
+    /* Custom shadows */
+    --shadow-soft: 0 2px 15px -3px hsla(330, 100%, 71%, 0.15);
+    --shadow-card: 0 4px 20px -5px hsla(340, 20%, 15%, 0.1);
+    --shadow-hover: 0 8px 30px -5px hsla(330, 100%, 71%, 0.25);
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(330 100% 71%) 0%, hsl(340 80% 60%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsla(350, 100%, 98%, 0.9) 0%, hsla(330, 50%, 95%, 0.9) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(350 50% 99%) 100%);
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 340 30% 8%;
+    --foreground: 350 20% 95%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 340 25% 12%;
+    --card-foreground: 350 20% 95%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 340 25% 12%;
+    --popover-foreground: 350 20% 95%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 330 100% 71%;
+    --primary-foreground: 340 20% 10%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 340 25% 18%;
+    --secondary-foreground: 350 20% 90%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 340 20% 20%;
+    --muted-foreground: 350 15% 60%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 15 40% 45%;
+    --accent-foreground: 350 20% 95%;
+
+    --cranberry: 340 70% 55%;
+    --cranberry-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --border: 340 20% 20%;
+    --input: 340 20% 20%;
+    --ring: 330 80% 65%;
+
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -100,6 +116,113 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  /* Custom button styles */
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:opacity-90 transition-all duration-300;
+    background: var(--gradient-primary);
+  }
+
+  .btn-primary:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-1px);
+  }
+
+  /* Product card hover effect */
+  .product-card {
+    @apply bg-card rounded-xl overflow-hidden transition-all duration-300;
+    box-shadow: var(--shadow-card);
+  }
+
+  .product-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-4px);
+  }
+
+  /* Category filter pill */
+  .filter-pill {
+    @apply px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300;
+  }
+
+  .filter-pill-active {
+    @apply bg-primary text-primary-foreground;
+  }
+
+  .filter-pill-inactive {
+    @apply bg-secondary text-secondary-foreground hover:bg-primary/10;
+  }
+
+  /* Star rating */
+  .star-filled {
+    @apply text-amber-400;
+  }
+
+  .star-empty {
+    @apply text-muted-foreground/30;
+  }
+
+  /* Cart badge */
+  .cart-badge {
+    @apply absolute -top-2 -right-2 bg-cranberry text-cranberry-foreground text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center;
+  }
+
+  /* Navbar styles */
+  .navbar {
+    @apply sticky top-0 z-50 bg-background/95 backdrop-blur-md border-b border-border;
+    box-shadow: 0 1px 10px hsla(340, 20%, 15%, 0.05);
+  }
+
+  /* Hero section */
+  .hero-section {
+    background: var(--gradient-hero);
+  }
+
+  /* Cart sidebar */
+  .cart-sidebar {
+    @apply fixed top-0 right-0 h-full bg-card z-50 shadow-2xl transition-transform duration-300;
+  }
+
+  /* Search bar */
+  .search-bar {
+    @apply bg-secondary border-none rounded-full px-4 py-2 focus:ring-2 focus:ring-primary/30 transition-all;
+  }
+}
+
+@layer utilities {
+  /* Animation utilities */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.3s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideInRight {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
   }
 }
