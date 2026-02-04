@@ -53,9 +53,9 @@ export const products: Product[] = [
   {
     id: 4,
     name: "Volumizing Mascara",
-    brand: "Maybelline",
+    brand: "Jaculine",
     price: 599,
-    image: "https://images.unsplash.com/photo-1631214524115-70fb2d2b8ab7?w=400&h=400&fit=crop",
+    image: "https://www.newu.in/cdn/shop/products/30068046-01_1024x1024.jpg?v=1745406970",
     rating: 4.6,
     reviewCount: 4520,
     category: "Makeup"
@@ -117,9 +117,9 @@ export const products: Product[] = [
   {
     id: 10,
     name: "Retinol Night Treatment",
-    brand: "Paula's Choice",
+    brand: "ROC's Choice",
     price: 2899,
-    image: "https://images.unsplash.com/photo-1570194065650-d99fb4b38b15?w=400&h=400&fit=crop",
+    image: "https://www.rocskincare.com/cdn/shop/files/ROC_692_RC_LSmaxhydration_Product.jpg?v=1741123214",
     rating: 4.7,
     reviewCount: 3120,
     category: "Skincare"
@@ -183,7 +183,7 @@ export const products: Product[] = [
     name: "Heat Protection Spray",
     brand: "Tresemme",
     price: 449,
-    image: "https://images.unsplash.com/photo-1522338242042-2d1c2c6e7c5e?w=400&h=400&fit=crop",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzh0Krv8vpni6MRmF13hESu1TrvPBf2FpCjA&s",
     rating: 4.3,
     reviewCount: 1890,
     category: "Haircare"
